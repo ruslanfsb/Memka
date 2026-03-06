@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Rickroll</title>
+
+<style>
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: black;
+    font-family: Arial, sans-serif;
+}
+
+/* Надпись */
+.banner {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    text-align: center;
+    background: red;
+    color: white;
+    font-size: 45px;
+    font-weight: bold;
+    padding: 15px;
+    z-index: 2;
+
+    animation: shake 0.5s infinite, pulse 1.5s infinite;
+}
+
+/* Видео */
+.video {
+    position: fixed;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    height: calc(100% - 80px);
+    border: none;
+}
+
+/* Анимация тряски */
+@keyframes shake {
+    0% { transform: translate(0px, 0px); }
+    25% { transform: translate(3px, -3px); }
+    50% { transform: translate(-3px, 3px); }
+    75% { transform: translate(3px, 3px); }
+    100% { transform: translate(0px, 0px); }
+}
+
+/* Анимация пульсации */
+@keyframes pulse {
+    0% { background: red; }
+    50% { background: darkred; }
+    100% { background: red; }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="banner">
+ТЫ ЗАРИКРОЛЕН!
+</div>
+
+<iframe class="video"
+src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1&controls=0"
+allow="autoplay"
+allowfullscreen>
+</iframe>
+
+</body>
+</html>
